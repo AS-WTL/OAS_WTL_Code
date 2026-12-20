@@ -1,0 +1,16 @@
+parameter,value,case_id
+u_upper,10,baseline
+u_upper,15,u_ub_15
+u_upper,20,u_ub_20
+u_upper,25,u_ub_25
+u_upper,30,u_ub_30
+mu_u,-15,mu_u_-15
+mu_u,-9,baseline
+mu_u,-3,mu_u_-3
+mu_u,3,mu_u_3
+mu_u,9,mu_u_9
+sigma_u,5,sigma_u_5
+sigma_u,10,sigma_u_10
+sigma_u,15,baseline
+sigma_u,20,sigma_u_20
+sigma_u,25,sigma_u_25

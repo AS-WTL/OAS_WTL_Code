@@ -1,0 +1,25 @@
+{
+  "seed": 2026,
+  "S": 5000,
+  "N": 8,
+  "raw_unit_minutes": 24,
+  "alpha_scale": 1,
+  "significant_digits": 4,
+  "rounding_basis": "stored 24-minute units",
+  "b_definition": "1=show-up; 0=no-show",
+  "no_show_probability": 0.1,
+  "unpunctuality_minutes": {
+    "mean": -9,
+    "sd": 15,
+    "lower": -30,
+    "upper": 10
+  },
+  "service_minutes": {
+    "mean_before_truncation": 21,
+    "sd_before_truncation": 12,
+    "lower": 0,
+    "upper": 75
+  },
+  "numpy_version": "1.21.6",
+  "scipy_version": "1.4.1"
+}

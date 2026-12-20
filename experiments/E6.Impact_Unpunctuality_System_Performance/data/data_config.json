@@ -1,0 +1,89 @@
+{
+  "spec": {
+    "S": 1000,
+    "N": 10,
+    "unit_minutes": 24,
+    "significant_digits": 4,
+    "alpha": 0.1,
+    "beta": 1.0,
+    "gamma": 1.5,
+    "Wbar": 60,
+    "theta": 75,
+    "unpunctuality_bounds_minutes": [
+      -20,
+      20
+    ],
+    "service_lognormal_minutes": {
+      "mean": 21,
+      "sd": 12,
+      "bounds": [
+        0,
+        75
+      ]
+    },
+    "no_show_probability": 0.1,
+    "data_seed": 3103,
+    "cases": [
+      {
+        "mu": -10,
+        "sigma": 12,
+        "file": "u_mu-10_sigma12.npy"
+      },
+      {
+        "mu": -5,
+        "sigma": 12,
+        "file": "u_mu-5_sigma12.npy"
+      },
+      {
+        "mu": 0,
+        "sigma": 12,
+        "file": "u_mu0_sigma12.npy"
+      },
+      {
+        "mu": 5,
+        "sigma": 12,
+        "file": "u_mu5_sigma12.npy"
+      },
+      {
+        "mu": 10,
+        "sigma": 12,
+        "file": "u_mu10_sigma12.npy"
+      },
+      {
+        "mu": 0,
+        "sigma": 4,
+        "file": "u_mu0_sigma4.npy"
+      },
+      {
+        "mu": 0,
+        "sigma": 8,
+        "file": "u_mu0_sigma8.npy"
+      },
+      {
+        "mu": 0,
+        "sigma": 16,
+        "file": "u_mu0_sigma16.npy"
+      },
+      {
+        "mu": 0,
+        "sigma": 20,
+        "file": "u_mu0_sigma20.npy"
+      }
+    ]
+  },
+  "numpy": "1.21.6",
+  "scipy": "1.4.1",
+  "sha256": {
+    "ksi.npy": "7bf7d85b2c664b2bc6f5868b0063deb67b0578347e1047882cc1d6f9aa0e562a",
+    "b.npy": "97dc62a6efda44f05055e775e5e98fc36c9ecc2fadd4a9118ecacc0c1d01629f",
+    "u_mu-10_sigma12.npy": "2d0452e76081e3292ad61b0ef6f7bd86979b129152f5dca44511e6aa5a8273fc",
+    "u_mu-5_sigma12.npy": "fd62ff80cd1691080d58428b5d709c84984f56cfc2042ae5e7ccc8e6783be5c2",
+    "u_mu0_sigma12.npy": "d047bd59b2db2ffd9a06ce6c64bb6785ceef1d2be9333faace36bfa025c88289",
+    "u_mu5_sigma12.npy": "e86defe168b0d6c9444f0045f8f78360753e350ba5876355c579c487050c8487",
+    "u_mu10_sigma12.npy": "6ff967fbdf450ca8eba931acf9165ab1f4b14bc55ffa03e11cba07a4823517f4",
+    "u_mu0_sigma4.npy": "c8f2af02d96c552924a4e36b79bb1419cb96c3b4cd1b1220595f1e03aa0715f0",
+    "u_mu0_sigma8.npy": "a7f9276daed8767512d2bc4d0ae76dcf1b829e2dc7eb2e55f270cdb504854071",
+    "u_mu0_sigma16.npy": "a5c619795ca71105260f0656924ea2627cbe12c70ac5023bc2556bd92868fa47",
+    "u_mu0_sigma20.npy": "7ea01f23d87d327c96d3dd2a289cd80e09ffc73633f253096eb59b7aa61bed9b"
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.idea/
+.DS_Store
+# Never commit Gurobi license files or private hospital data.
+gurobi.lic
+*.lic
+private_data/
