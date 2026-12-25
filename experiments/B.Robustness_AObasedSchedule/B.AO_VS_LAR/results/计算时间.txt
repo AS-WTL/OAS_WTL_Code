@@ -1,0 +1,1951 @@
+C:\Softwares\Anaconda3\python.exe D:\ZhangMin\OAS_WTL_20261212\experiments\B2.Robustness_LARbasedSchedule2\run_all.py 
+Reading the first 7 columns of the B1 scenarios from D:\ZhangMin\OAS_WTL_20261212\experiments\B1.Robustness_AObasedSchedule\data
+LAR 82/162  [30, '(-10,10)', -5, 5, 0.05]
+LAR optimal cost = 27.21189789, runtime = 770.96s
+LAR 83/162  [30, '(-10,10)', -5, 5, 0.15]
+LAR optimal cost = 32.44665247, runtime = 779.60s
+LAR 84/162  [30, '(-10,10)', -5, 5, 0.25]
+LAR optimal cost = 37.13978291, runtime = 769.47s
+LAR 85/162  [30, '(-10,10)', -5, 10, 0.05]
+LAR optimal cost = 29.74576242, runtime = 760.47s
+LAR 86/162  [30, '(-10,10)', -5, 10, 0.15]
+LAR optimal cost = 34.32544508, runtime = 748.49s
+LAR 87/162  [30, '(-10,10)', -5, 10, 0.25]
+LAR optimal cost = 38.99814264, runtime = 790.54s
+LAR 88/162  [30, '(-10,10)', -5, 15, 0.05]
+LAR optimal cost = 30.53028499, runtime = 775.50s
+LAR 89/162  [30, '(-10,10)', -5, 15, 0.15]
+LAR optimal cost = 35.08146469, runtime = 742.23s
+LAR 90/162  [30, '(-10,10)', -5, 15, 0.25]
+LAR optimal cost = 39.54660651, runtime = 782.27s
+LAR 91/162  [30, '(-10,10)', 0, 5, 0.05]
+LAR optimal cost = 30.33156720, runtime = 744.54s
+LAR 92/162  [30, '(-10,10)', 0, 5, 0.15]
+LAR optimal cost = 35.05842759, runtime = 762.08s
+LAR 93/162  [30, '(-10,10)', 0, 5, 0.25]
+LAR optimal cost = 39.94125809, runtime = 741.11s
+LAR 94/162  [30, '(-10,10)', 0, 10, 0.05]
+LAR optimal cost = 30.80293777, runtime = 679.76s
+LAR 95/162  [30, '(-10,10)', 0, 10, 0.15]
+LAR optimal cost = 35.54311550, runtime = 677.55s
+LAR 96/162  [30, '(-10,10)', 0, 10, 0.25]
+LAR optimal cost = 40.19885425, runtime = 680.23s
+LAR 97/162  [30, '(-10,10)', 0, 15, 0.05]
+LAR optimal cost = 31.01123568, runtime = 664.67s
+LAR 98/162  [30, '(-10,10)', 0, 15, 0.15]
+LAR optimal cost = 35.68280286, runtime = 676.31s
+LAR 99/162  [30, '(-10,10)', 0, 15, 0.25]
+LAR optimal cost = 40.26133825, runtime = 667.54s
+LAR 100/162  [30, '(-10,10)', 5, 5, 0.05]
+LAR optimal cost = 33.89438299, runtime = 666.16s
+LAR 101/162  [30, '(-10,10)', 5, 5, 0.15]
+LAR optimal cost = 38.71083411, runtime = 676.94s
+LAR 102/162  [30, '(-10,10)', 5, 5, 0.25]
+LAR optimal cost = 42.77222643, runtime = 656.21s
+LAR 103/162  [30, '(-10,10)', 5, 10, 0.05]
+LAR optimal cost = 32.30598834, runtime = 638.38s
+LAR 104/162  [30, '(-10,10)', 5, 10, 0.15]
+LAR optimal cost = 36.95349726, runtime = 624.39s
+LAR 105/162  [30, '(-10,10)', 5, 10, 0.25]
+LAR optimal cost = 41.23177157, runtime = 641.42s
+LAR 106/162  [30, '(-10,10)', 5, 15, 0.05]
+LAR optimal cost = 31.67142280, runtime = 637.90s
+LAR 107/162  [30, '(-10,10)', 5, 15, 0.15]
+LAR optimal cost = 36.55476911, runtime = 648.39s
+LAR 108/162  [30, '(-10,10)', 5, 15, 0.25]
+LAR optimal cost = 40.65055268, runtime = 674.41s
+LAR 109/162  [30, '(-15,15)', -5, 5, 0.05]
+LAR optimal cost = 26.79546168, runtime = 649.38s
+LAR 110/162  [30, '(-15,15)', -5, 5, 0.15]
+LAR optimal cost = 32.25444043, runtime = 662.09s
+LAR 111/162  [30, '(-15,15)', -5, 5, 0.25]
+LAR optimal cost = 37.11727594, runtime = 681.52s
+LAR 112/162  [30, '(-15,15)', -5, 10, 0.05]
+LAR optimal cost = 29.63749701, runtime = 647.69s
+LAR 113/162  [30, '(-15,15)', -5, 10, 0.15]
+LAR optimal cost = 34.73242261, runtime = 675.90s
+LAR 114/162  [30, '(-15,15)', -5, 10, 0.25]
+LAR optimal cost = 39.28413868, runtime = 641.56s
+LAR 115/162  [30, '(-15,15)', -5, 15, 0.05]
+LAR optimal cost = 31.28437833, runtime = 637.32s
+LAR 116/162  [30, '(-15,15)', -5, 15, 0.15]
+LAR optimal cost = 36.38223419, runtime = 633.88s
+LAR 117/162  [30, '(-15,15)', -5, 15, 0.25]
+LAR optimal cost = 40.51832221, runtime = 649.26s
+LAR 118/162  [30, '(-15,15)', 0, 5, 0.05]
+LAR optimal cost = 30.58303991, runtime = 675.55s
+LAR 119/162  [30, '(-15,15)', 0, 5, 0.15]
+LAR optimal cost = 35.48227503, runtime = 658.22s
+LAR 120/162  [30, '(-15,15)', 0, 5, 0.25]
+LAR optimal cost = 40.56908012, runtime = 684.40s
+LAR 121/162  [30, '(-15,15)', 0, 10, 0.05]
+LAR optimal cost = 32.00213577, runtime = 628.02s
+LAR 122/162  [30, '(-15,15)', 0, 10, 0.15]
+LAR optimal cost = 37.29400571, runtime = 659.22s
+LAR 123/162  [30, '(-15,15)', 0, 10, 0.25]
+LAR optimal cost = 41.46162151, runtime = 640.57s
+LAR 124/162  [30, '(-15,15)', 0, 15, 0.05]
+LAR optimal cost = 32.34802166, runtime = 651.71s
+LAR 125/162  [30, '(-15,15)', 0, 15, 0.15]
+LAR optimal cost = 37.60702641, runtime = 654.86s
+LAR 126/162  [30, '(-15,15)', 0, 15, 0.25]
+LAR optimal cost = 41.77230599, runtime = 652.62s
+LAR 127/162  [30, '(-15,15)', 5, 5, 0.05]
+LAR optimal cost = 35.53388826, runtime = 647.40s
+LAR 128/162  [30, '(-15,15)', 5, 5, 0.15]
+LAR optimal cost = 40.45052127, runtime = 616.25s
+LAR 129/162  [30, '(-15,15)', 5, 5, 0.25]
+LAR optimal cost = 44.50811368, runtime = 676.38s
+LAR 130/162  [30, '(-15,15)', 5, 10, 0.05]
+LAR optimal cost = 34.06811036, runtime = 646.50s
+LAR 131/162  [30, '(-15,15)', 5, 10, 0.15]
+LAR optimal cost = 39.66261441, runtime = 660.60s
+LAR 132/162  [30, '(-15,15)', 5, 10, 0.25]
+LAR optimal cost = 43.78169179, runtime = 649.89s
+LAR 133/162  [30, '(-15,15)', 5, 15, 0.05]
+LAR optimal cost = 33.18410831, runtime = 660.86s
+LAR 134/162  [30, '(-15,15)', 5, 15, 0.15]
+LAR optimal cost = 38.60017351, runtime = 677.87s
+LAR 135/162  [30, '(-15,15)', 5, 15, 0.25]
+LAR optimal cost = 42.81557018, runtime = 682.94s
+LAR 136/162  [30, '(-20,20)', -5, 5, 0.05]
+LAR optimal cost = 26.81526094, runtime = 631.97s
+LAR 137/162  [30, '(-20,20)', -5, 5, 0.15]
+LAR optimal cost = 32.52634601, runtime = 671.33s
+LAR 138/162  [30, '(-20,20)', -5, 5, 0.25]
+LAR optimal cost = 37.57363218, runtime = 648.42s
+LAR 139/162  [30, '(-20,20)', -5, 10, 0.05]
+LAR optimal cost = 29.70388963, runtime = 666.35s
+LAR 140/162  [30, '(-20,20)', -5, 10, 0.15]
+LAR optimal cost = 34.93368725, runtime = 641.79s
+LAR 141/162  [30, '(-20,20)', -5, 10, 0.25]
+LAR optimal cost = 39.46851623, runtime = 658.22s
+LAR 142/162  [30, '(-20,20)', -5, 15, 0.05]
+LAR optimal cost = 32.11284700, runtime = 646.15s
+LAR 143/162  [30, '(-20,20)', -5, 15, 0.15]
+LAR optimal cost = 37.31404989, runtime = 670.92s
+LAR 144/162  [30, '(-20,20)', -5, 15, 0.25]
+LAR optimal cost = 41.35032955, runtime = 669.78s
+LAR 145/162  [30, '(-20,20)', 0, 5, 0.05]
+LAR optimal cost = 30.72518596, runtime = 630.41s
+LAR 146/162  [30, '(-20,20)', 0, 5, 0.15]
+LAR optimal cost = 35.87350053, runtime = 678.79s
+LAR 147/162  [30, '(-20,20)', 0, 5, 0.25]
+LAR optimal cost = 41.25154217, runtime = 630.45s
+LAR 148/162  [30, '(-20,20)', 0, 10, 0.05]
+LAR optimal cost = 32.88985954, runtime = 679.24s
+LAR 149/162  [30, '(-20,20)', 0, 10, 0.15]
+LAR optimal cost = 38.23287182, runtime = 687.81s
+LAR 150/162  [30, '(-20,20)', 0, 10, 0.25]
+LAR optimal cost = 42.57164669, runtime = 659.45s
+LAR 151/162  [30, '(-20,20)', 0, 15, 0.05]
+LAR optimal cost = 33.78836014, runtime = 658.27s
+LAR 152/162  [30, '(-20,20)', 0, 15, 0.15]
+LAR optimal cost = 39.22158414, runtime = 639.87s
+LAR 153/162  [30, '(-20,20)', 0, 15, 0.25]
+LAR optimal cost = 43.22384189, runtime = 685.46s
+LAR 154/162  [30, '(-20,20)', 5, 5, 0.05]
+LAR optimal cost = 36.04182975, runtime = 647.45s
+LAR 155/162  [30, '(-20,20)', 5, 5, 0.15]
+LAR optimal cost = 41.09239122, runtime = 653.90s
+LAR 156/162  [30, '(-20,20)', 5, 5, 0.25]
+LAR optimal cost = 45.22942786, runtime = 687.38s
+LAR 157/162  [30, '(-20,20)', 5, 10, 0.05]
+LAR optimal cost = 35.85121080, runtime = 669.34s
+LAR 158/162  [30, '(-20,20)', 5, 10, 0.15]
+LAR optimal cost = 41.62698480, runtime = 632.62s
+LAR 159/162  [30, '(-20,20)', 5, 10, 0.25]
+LAR optimal cost = 45.19193586, runtime = 677.45s
+LAR 160/162  [30, '(-20,20)', 5, 15, 0.05]
+LAR optimal cost = 35.15735295, runtime = 676.43s
+LAR 161/162  [30, '(-20,20)', 5, 15, 0.15]
+LAR optimal cost = 41.05307911, runtime = 620.68s
+LAR 162/162  [30, '(-20,20)', 5, 15, 0.25]
+LAR optimal cost = 44.60269134, runtime = 644.90s
+LAR 1/162  [24, '(-10,10)', -5, 5, 0.05]
+LAR optimal cost = 24.49503206, runtime = 674.62s
+LAR 2/162  [24, '(-10,10)', -5, 5, 0.15]
+LAR optimal cost = 28.09756074, runtime = 698.64s
+LAR 3/162  [24, '(-10,10)', -5, 5, 0.25]
+LAR optimal cost = 31.04324487, runtime = 653.42s
+LAR 4/162  [24, '(-10,10)', -5, 10, 0.05]
+LAR optimal cost = 26.80415313, runtime = 678.42s
+LAR 5/162  [24, '(-10,10)', -5, 10, 0.15]
+LAR optimal cost = 30.10251265, runtime = 650.84s
+LAR 6/162  [24, '(-10,10)', -5, 10, 0.25]
+LAR optimal cost = 33.00519350, runtime = 628.88s
+LAR 7/162  [24, '(-10,10)', -5, 15, 0.05]
+LAR optimal cost = 27.40185983, runtime = 617.98s
+LAR 8/162  [24, '(-10,10)', -5, 15, 0.15]
+LAR optimal cost = 30.68695512, runtime = 652.34s
+LAR 9/162  [24, '(-10,10)', -5, 15, 0.25]
+LAR optimal cost = 33.54859220, runtime = 672.96s
+LAR 10/162  [24, '(-10,10)', 0, 5, 0.05]
+LAR optimal cost = 27.66283284, runtime = 653.73s
+LAR 11/162  [24, '(-10,10)', 0, 5, 0.15]
+LAR optimal cost = 30.95603845, runtime = 637.95s
+LAR 12/162  [24, '(-10,10)', 0, 5, 0.25]
+LAR optimal cost = 34.01956139, runtime = 657.45s
+LAR 13/162  [24, '(-10,10)', 0, 10, 0.05]
+LAR optimal cost = 27.84477885, runtime = 645.79s
+LAR 14/162  [24, '(-10,10)', 0, 10, 0.15]
+LAR optimal cost = 31.15442713, runtime = 667.77s
+LAR 15/162  [24, '(-10,10)', 0, 10, 0.25]
+LAR optimal cost = 34.01075432, runtime = 701.57s
+LAR 16/162  [24, '(-10,10)', 0, 15, 0.05]
+LAR optimal cost = 27.91692904, runtime = 657.27s
+LAR 17/162  [24, '(-10,10)', 0, 15, 0.15]
+LAR optimal cost = 31.25033014, runtime = 654.23s
+LAR 18/162  [24, '(-10,10)', 0, 15, 0.25]
+LAR optimal cost = 34.08502748, runtime = 666.66s
+LAR 19/162  [24, '(-10,10)', 5, 5, 0.05]
+LAR optimal cost = 30.98747816, runtime = 656.51s
+LAR 20/162  [24, '(-10,10)', 5, 5, 0.15]
+LAR optimal cost = 34.29039646, runtime = 673.65s
+LAR 21/162  [24, '(-10,10)', 5, 5, 0.25]
+LAR optimal cost = 36.72262609, runtime = 702.23s
+LAR 22/162  [24, '(-10,10)', 5, 10, 0.05]
+LAR optimal cost = 29.09174795, runtime = 664.82s
+LAR 23/162  [24, '(-10,10)', 5, 10, 0.15]
+LAR optimal cost = 32.44309766, runtime = 686.23s
+LAR 24/162  [24, '(-10,10)', 5, 10, 0.25]
+LAR optimal cost = 35.45817386, runtime = 671.93s
+LAR 25/162  [24, '(-10,10)', 5, 15, 0.05]
+LAR optimal cost = 28.21204418, runtime = 723.27s
+LAR 26/162  [24, '(-10,10)', 5, 15, 0.15]
+LAR optimal cost = 31.70166052, runtime = 702.27s
+LAR 27/162  [24, '(-10,10)', 5, 15, 0.25]
+LAR optimal cost = 34.81114171, runtime = 682.91s
+LAR 28/162  [24, '(-15,15)', -5, 5, 0.05]
+LAR optimal cost = 24.08408880, runtime = 679.33s
+LAR 29/162  [24, '(-15,15)', -5, 5, 0.15]
+LAR optimal cost = 27.95635923, runtime = 674.59s
+LAR 30/162  [24, '(-15,15)', -5, 5, 0.25]
+LAR optimal cost = 31.09312386, runtime = 648.31s
+LAR 31/162  [24, '(-15,15)', -5, 10, 0.05]
+LAR optimal cost = 26.91264108, runtime = 664.33s
+LAR 32/162  [24, '(-15,15)', -5, 10, 0.15]
+LAR optimal cost = 30.30036628, runtime = 626.56s
+LAR 33/162  [24, '(-15,15)', -5, 10, 0.25]
+LAR optimal cost = 32.98786781, runtime = 635.21s
+LAR 34/162  [24, '(-15,15)', -5, 15, 0.05]
+LAR optimal cost = 28.23444724, runtime = 640.44s
+LAR 35/162  [24, '(-15,15)', -5, 15, 0.15]
+LAR optimal cost = 31.50037110, runtime = 653.22s
+LAR 36/162  [24, '(-15,15)', -5, 15, 0.25]
+LAR optimal cost = 34.25160533, runtime = 655.43s
+LAR 37/162  [24, '(-15,15)', 0, 5, 0.05]
+LAR optimal cost = 28.03789624, runtime = 674.79s
+LAR 38/162  [24, '(-15,15)', 0, 5, 0.15]
+LAR optimal cost = 31.41792626, runtime = 670.28s
+LAR 39/162  [24, '(-15,15)', 0, 5, 0.25]
+LAR optimal cost = 34.57718962, runtime = 669.53s
+LAR 40/162  [24, '(-15,15)', 0, 10, 0.05]
+LAR optimal cost = 28.69540443, runtime = 644.49s
+LAR 41/162  [24, '(-15,15)', 0, 10, 0.15]
+LAR optimal cost = 32.28363588, runtime = 662.29s
+LAR 42/162  [24, '(-15,15)', 0, 10, 0.25]
+LAR optimal cost = 35.21876094, runtime = 665.59s
+LAR 43/162  [24, '(-15,15)', 0, 15, 0.05]
+LAR optimal cost = 28.92799998, runtime = 669.65s
+LAR 44/162  [24, '(-15,15)', 0, 15, 0.15]
+LAR optimal cost = 32.53122799, runtime = 675.80s
+LAR 45/162  [24, '(-15,15)', 0, 15, 0.25]
+LAR optimal cost = 35.31489257, runtime = 672.94s
+LAR 46/162  [24, '(-15,15)', 5, 5, 0.05]
+LAR optimal cost = 32.21367852, runtime = 649.71s
+LAR 47/162  [24, '(-15,15)', 5, 5, 0.15]
+LAR optimal cost = 35.85022173, runtime = 628.67s
+LAR 48/162  [24, '(-15,15)', 5, 5, 0.25]
+LAR optimal cost = 38.65959669, runtime = 618.18s
+LAR 49/162  [24, '(-15,15)', 5, 10, 0.05]
+LAR optimal cost = 30.73844760, runtime = 668.71s
+LAR 50/162  [24, '(-15,15)', 5, 10, 0.15]
+LAR optimal cost = 34.51592292, runtime = 643.10s
+LAR 51/162  [24, '(-15,15)', 5, 10, 0.25]
+LAR optimal cost = 37.43686754, runtime = 638.69s
+LAR 52/162  [24, '(-15,15)', 5, 15, 0.05]
+LAR optimal cost = 30.00847169, runtime = 645.76s
+LAR 53/162  [24, '(-15,15)', 5, 15, 0.15]
+LAR optimal cost = 33.86998373, runtime = 646.98s
+LAR 54/162  [24, '(-15,15)', 5, 15, 0.25]
+LAR optimal cost = 36.20924877, runtime = 682.69s
+LAR 55/162  [24, '(-20,20)', -5, 5, 0.05]
+LAR optimal cost = 24.10837919, runtime = 648.25s
+LAR 56/162  [24, '(-20,20)', -5, 5, 0.15]
+LAR optimal cost = 28.28197972, runtime = 646.30s
+LAR 57/162  [24, '(-20,20)', -5, 5, 0.25]
+LAR optimal cost = 31.62698855, runtime = 680.71s
+LAR 58/162  [24, '(-20,20)', -5, 10, 0.05]
+LAR optimal cost = 26.90397865, runtime = 652.49s
+LAR 59/162  [24, '(-20,20)', -5, 10, 0.15]
+LAR optimal cost = 30.30253653, runtime = 655.70s
+LAR 60/162  [24, '(-20,20)', -5, 10, 0.25]
+LAR optimal cost = 33.26094483, runtime = 646.34s
+LAR 61/162  [24, '(-20,20)', -5, 15, 0.05]
+LAR optimal cost = 28.59126467, runtime = 655.28s
+LAR 62/162  [24, '(-20,20)', -5, 15, 0.15]
+LAR optimal cost = 31.84996106, runtime = 629.37s
+LAR 63/162  [24, '(-20,20)', -5, 15, 0.25]
+LAR optimal cost = 34.65500227, runtime = 638.75s
+LAR 64/162  [24, '(-20,20)', 0, 5, 0.05]
+LAR optimal cost = 28.17592142, runtime = 634.16s
+LAR 65/162  [24, '(-20,20)', 0, 5, 0.15]
+LAR optimal cost = 31.79405645, runtime = 688.31s
+LAR 66/162  [24, '(-20,20)', 0, 5, 0.25]
+LAR optimal cost = 35.14055860, runtime = 652.71s
+LAR 67/162  [24, '(-20,20)', 0, 10, 0.05]
+LAR optimal cost = 29.10167190, runtime = 618.26s
+LAR 68/162  [24, '(-20,20)', 0, 10, 0.15]
+LAR optimal cost = 32.91537296, runtime = 655.78s
+LAR 69/162  [24, '(-20,20)', 0, 10, 0.25]
+LAR optimal cost = 36.12989078, runtime = 680.08s
+LAR 70/162  [24, '(-20,20)', 0, 15, 0.05]
+LAR optimal cost = 30.05987405, runtime = 676.88s
+LAR 71/162  [24, '(-20,20)', 0, 15, 0.15]
+LAR optimal cost = 33.68554036, runtime = 631.14s
+LAR 72/162  [24, '(-20,20)', 0, 15, 0.25]
+LAR optimal cost = 36.44369813, runtime = 640.38s
+LAR 73/162  [24, '(-20,20)', 5, 5, 0.05]
+LAR optimal cost = 32.56637636, runtime = 640.26s
+LAR 74/162  [24, '(-20,20)', 5, 5, 0.15]
+LAR optimal cost = 36.53028413, runtime = 656.06s
+LAR 75/162  [24, '(-20,20)', 5, 5, 0.25]
+LAR optimal cost = 39.52261866, runtime = 653.99s
+LAR 76/162  [24, '(-20,20)', 5, 10, 0.05]
+LAR optimal cost = 32.49476527, runtime = 642.83s
+LAR 77/162  [24, '(-20,20)', 5, 10, 0.15]
+LAR optimal cost = 36.50491959, runtime = 658.66s
+LAR 78/162  [24, '(-20,20)', 5, 10, 0.25]
+LAR optimal cost = 38.91549767, runtime = 698.26s
+LAR 79/162  [24, '(-20,20)', 5, 15, 0.05]
+LAR optimal cost = 31.69129294, runtime = 620.76s
+LAR 80/162  [24, '(-20,20)', 5, 15, 0.15]
+LAR optimal cost = 35.50431001, runtime = 663.87s
+LAR 81/162  [24, '(-20,20)', 5, 15, 0.25]
+LAR optimal cost = 37.75323499, runtime = 622.12s
+AO M-ILSM 1/162  [24, '(-10,10)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 24.49713094, preprocessing = 5.06s, total = 32.13s; MIPSOL cuts = [50, 1, 1], root cuts = [2397, 16]
+AO M-ILSM 2/162  [24, '(-10,10)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.19014343, preprocessing = 5.12s, total = 26.18s; MIPSOL cuts = [150, 3, 1], root cuts = [2331, 38]
+AO M-ILSM 3/162  [24, '(-10,10)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.51032520, preprocessing = 5.13s, total = 22.01s; MIPSOL cuts = [300, 6, 1], root cuts = [2205, 32]
+AO M-ILSM 4/162  [24, '(-10,10)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 27.05008815, preprocessing = 7.17s, total = 34.38s; MIPSOL cuts = [100, 2, 0], root cuts = [2218, 13]
+AO M-ILSM 5/162  [24, '(-10,10)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.42642430, preprocessing = 7.27s, total = 28.59s; MIPSOL cuts = [319, 8, 4], root cuts = [2181, 22]
+AO M-ILSM 6/162  [24, '(-10,10)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.31455122, preprocessing = 6.81s, total = 30.37s; MIPSOL cuts = [605, 10, 14], root cuts = [2343, 20]
+AO M-ILSM 7/162  [24, '(-10,10)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 27.75758573, preprocessing = 9.11s, total = 31.69s; MIPSOL cuts = [300, 6, 1], root cuts = [2178, 13]
+AO M-ILSM 8/162  [24, '(-10,10)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.18309302, preprocessing = 8.59s, total = 32.21s; MIPSOL cuts = [330, 7, 4], root cuts = [2084, 37]
+AO M-ILSM 9/162  [24, '(-10,10)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.92783454, preprocessing = 7.43s, total = 31.42s; MIPSOL cuts = [557, 15, 8], root cuts = [2498, 12]
+AO M-ILSM 10/162  [24, '(-10,10)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 27.88559764, preprocessing = 10.51s, total = 35.05s; MIPSOL cuts = [200, 4, 1], root cuts = [2235, 4]
+AO M-ILSM 11/162  [24, '(-10,10)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.01954098, preprocessing = 9.54s, total = 34.58s; MIPSOL cuts = [161, 4, 1], root cuts = [2176, 26]
+AO M-ILSM 12/162  [24, '(-10,10)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.88546269, preprocessing = 8.73s, total = 27.97s; MIPSOL cuts = [383, 6, 10], root cuts = [2262, 20]
+AO M-ILSM 13/162  [24, '(-10,10)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.21519388, preprocessing = 10.87s, total = 41.07s; MIPSOL cuts = [200, 4, 0], root cuts = [1941, 15]
+AO M-ILSM 14/162  [24, '(-10,10)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.72359097, preprocessing = 10.17s, total = 41.47s; MIPSOL cuts = [271, 6, 3], root cuts = [2200, 28]
+AO M-ILSM 15/162  [24, '(-10,10)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.41185233, preprocessing = 9.31s, total = 32.23s; MIPSOL cuts = [524, 15, 14], root cuts = [2136, 15]
+AO M-ILSM 16/162  [24, '(-10,10)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.33758341, preprocessing = 11.98s, total = 39.69s; MIPSOL cuts = [350, 7, 1], root cuts = [2205, 8]
+AO M-ILSM 17/162  [24, '(-10,10)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.96218624, preprocessing = 10.54s, total = 29.77s; MIPSOL cuts = [251, 6, 3], root cuts = [2241, 31]
+AO M-ILSM 18/162  [24, '(-10,10)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.52541252, preprocessing = 9.17s, total = 29.80s; MIPSOL cuts = [526, 13, 9], root cuts = [2627, 16]
+AO M-ILSM 19/162  [24, '(-10,10)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.10217192, preprocessing = 13.73s, total = 40.67s; MIPSOL cuts = [150, 3, 1], root cuts = [2188, 7]
+AO M-ILSM 20/162  [24, '(-10,10)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.58467848, preprocessing = 11.87s, total = 33.24s; MIPSOL cuts = [174, 4, 3], root cuts = [2247, 23]
+AO M-ILSM 21/162  [24, '(-10,10)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.47939741, preprocessing = 10.08s, total = 34.31s; MIPSOL cuts = [313, 7, 7], root cuts = [2291, 12]
+AO M-ILSM 22/162  [24, '(-10,10)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 29.80659739, preprocessing = 12.70s, total = 42.47s; MIPSOL cuts = [300, 6, 0], root cuts = [2482, 8]
+AO M-ILSM 23/162  [24, '(-10,10)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.17891152, preprocessing = 11.27s, total = 31.51s; MIPSOL cuts = [193, 4, 2], root cuts = [2257, 29]
+AO M-ILSM 24/162  [24, '(-10,10)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.41820420, preprocessing = 9.68s, total = 43.39s; MIPSOL cuts = [377, 8, 7], root cuts = [2296, 13]
+AO M-ILSM 25/162  [24, '(-10,10)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 29.01863628, preprocessing = 13.88s, total = 40.89s; MIPSOL cuts = [300, 6, 1], root cuts = [1960, 13]
+AO M-ILSM 26/162  [24, '(-10,10)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.43241874, preprocessing = 11.21s, total = 30.56s; MIPSOL cuts = [149, 3, 0], root cuts = [1944, 28]
+AO M-ILSM 27/162  [24, '(-10,10)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.16646017, preprocessing = 9.61s, total = 32.70s; MIPSOL cuts = [269, 8, 5], root cuts = [2289, 12]
+AO M-ILSM 28/162  [24, '(-15,15)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 24.18332051, preprocessing = 10.99s, total = 36.98s; MIPSOL cuts = [50, 1, 1], root cuts = [2690, 4]
+AO M-ILSM 29/162  [24, '(-15,15)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.72401668, preprocessing = 10.13s, total = 38.07s; MIPSOL cuts = [200, 4, 2], root cuts = [2245, 39]
+AO M-ILSM 30/162  [24, '(-15,15)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.59696830, preprocessing = 8.86s, total = 28.44s; MIPSOL cuts = [150, 3, 1], root cuts = [2676, 24]
+AO M-ILSM 31/162  [24, '(-15,15)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 27.75601330, preprocessing = 11.55s, total = 37.69s; MIPSOL cuts = [150, 3, 1], root cuts = [2144, 17]
+AO M-ILSM 32/162  [24, '(-15,15)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.66565686, preprocessing = 10.75s, total = 33.67s; MIPSOL cuts = [304, 7, 3], root cuts = [2276, 25]
+AO M-ILSM 33/162  [24, '(-15,15)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.62946022, preprocessing = 9.19s, total = 34.66s; MIPSOL cuts = [335, 7, 4], root cuts = [2299, 28]
+AO M-ILSM 34/162  [24, '(-15,15)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 29.44356826, preprocessing = 12.40s, total = 48.05s; MIPSOL cuts = [200, 4, 1], root cuts = [2161, 10]
+AO M-ILSM 35/162  [24, '(-15,15)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.24564012, preprocessing = 11.02s, total = 34.50s; MIPSOL cuts = [312, 6, 4], root cuts = [2525, 45]
+AO M-ILSM 36/162  [24, '(-15,15)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.22380670, preprocessing = 9.73s, total = 30.79s; MIPSOL cuts = [150, 3, 2], root cuts = [2689, 16]
+AO M-ILSM 37/162  [24, '(-15,15)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.31721034, preprocessing = 13.50s, total = 39.76s; MIPSOL cuts = [200, 4, 1], root cuts = [2258, 15]
+AO M-ILSM 38/162  [24, '(-15,15)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.91495433, preprocessing = 12.28s, total = 34.34s; MIPSOL cuts = [309, 8, 2], root cuts = [1988, 24]
+AO M-ILSM 39/162  [24, '(-15,15)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.11667508, preprocessing = 10.65s, total = 33.89s; MIPSOL cuts = [310, 6, 4], root cuts = [2242, 18]
+AO M-ILSM 40/162  [24, '(-15,15)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.14217541, preprocessing = 12.70s, total = 42.07s; MIPSOL cuts = [173, 4, 1], root cuts = [2246, 8]
+AO M-ILSM 41/162  [24, '(-15,15)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.89738481, preprocessing = 11.08s, total = 33.74s; MIPSOL cuts = [100, 2, 1], root cuts = [2278, 33]
+AO M-ILSM 42/162  [24, '(-15,15)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.77874711, preprocessing = 9.92s, total = 39.02s; MIPSOL cuts = [516, 10, 7], root cuts = [2380, 21]
+AO M-ILSM 43/162  [24, '(-15,15)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.57746639, preprocessing = 13.45s, total = 37.98s; MIPSOL cuts = [100, 2, 1], root cuts = [1994, 9]
+AO M-ILSM 44/162  [24, '(-15,15)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.57405524, preprocessing = 11.50s, total = 33.37s; MIPSOL cuts = [100, 2, 1], root cuts = [2253, 32]
+AO M-ILSM 45/162  [24, '(-15,15)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 38.26199045, preprocessing = 10.26s, total = 33.04s; MIPSOL cuts = [404, 8, 5], root cuts = [2366, 26]
+AO M-ILSM 46/162  [24, '(-15,15)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.51761924, preprocessing = 15.05s, total = 46.98s; MIPSOL cuts = [200, 4, 0], root cuts = [2223, 3]
+AO M-ILSM 47/162  [24, '(-15,15)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.65862474, preprocessing = 13.83s, total = 37.33s; MIPSOL cuts = [197, 4, 1], root cuts = [2553, 28]
+AO M-ILSM 48/162  [24, '(-15,15)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.85339675, preprocessing = 11.68s, total = 37.76s; MIPSOL cuts = [555, 9, 18], root cuts = [2279, 21]
+AO M-ILSM 49/162  [24, '(-15,15)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.23835745, preprocessing = 13.87s, total = 60.29s; MIPSOL cuts = [150, 3, 1], root cuts = [2276, 4]
+AO M-ILSM 50/162  [24, '(-15,15)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.17860936, preprocessing = 13.20s, total = 39.68s; MIPSOL cuts = [324, 6, 5], root cuts = [2257, 27]
+AO M-ILSM 51/162  [24, '(-15,15)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.85174749, preprocessing = 11.38s, total = 35.39s; MIPSOL cuts = [233, 6, 5], root cuts = [2380, 37]
+AO M-ILSM 52/162  [24, '(-15,15)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.74124557, preprocessing = 13.32s, total = 39.04s; MIPSOL cuts = [300, 6, 1], root cuts = [2037, 14]
+AO M-ILSM 53/162  [24, '(-15,15)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.84213980, preprocessing = 11.90s, total = 44.60s; MIPSOL cuts = [293, 6, 1], root cuts = [2311, 33]
+AO M-ILSM 54/162  [24, '(-15,15)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.50473891, preprocessing = 11.32s, total = 40.66s; MIPSOL cuts = [545, 11, 19], root cuts = [2369, 35]
+AO M-ILSM 55/162  [24, '(-20,20)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 24.46019728, preprocessing = 12.15s, total = 29.91s; MIPSOL cuts = [100, 2, 1], root cuts = [2371, 13]
+AO M-ILSM 56/162  [24, '(-20,20)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.39926879, preprocessing = 10.48s, total = 32.57s; MIPSOL cuts = [250, 5, 1], root cuts = [2158, 25]
+AO M-ILSM 57/162  [24, '(-20,20)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.30510744, preprocessing = 9.10s, total = 29.38s; MIPSOL cuts = [465, 10, 6], root cuts = [1986, 37]
+AO M-ILSM 58/162  [24, '(-20,20)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.28306971, preprocessing = 12.48s, total = 50.55s; MIPSOL cuts = [250, 5, 1], root cuts = [2241, 16]
+AO M-ILSM 59/162  [24, '(-20,20)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.10596824, preprocessing = 11.68s, total = 34.82s; MIPSOL cuts = [487, 9, 9], root cuts = [2293, 41]
+AO M-ILSM 60/162  [24, '(-20,20)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.90342807, preprocessing = 10.02s, total = 30.21s; MIPSOL cuts = [642, 12, 9], root cuts = [2400, 35]
+AO M-ILSM 61/162  [24, '(-20,20)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.06146217, preprocessing = 12.64s, total = 37.77s; MIPSOL cuts = [200, 4, 1], root cuts = [2427, 12]
+AO M-ILSM 62/162  [24, '(-20,20)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.60378802, preprocessing = 10.63s, total = 33.82s; MIPSOL cuts = [250, 4, 1], root cuts = [2235, 57]
+AO M-ILSM 63/162  [24, '(-20,20)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.00173117, preprocessing = 9.44s, total = 33.24s; MIPSOL cuts = [356, 6, 8], root cuts = [2107, 30]
+AO M-ILSM 64/162  [24, '(-20,20)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 28.55562713, preprocessing = 15.11s, total = 36.73s; MIPSOL cuts = [150, 3, 1], root cuts = [2456, 8]
+AO M-ILSM 65/162  [24, '(-20,20)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.99931330, preprocessing = 12.90s, total = 34.61s; MIPSOL cuts = [349, 7, 4], root cuts = [2315, 27]
+AO M-ILSM 66/162  [24, '(-20,20)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.92936957, preprocessing = 11.20s, total = 32.25s; MIPSOL cuts = [576, 12, 10], root cuts = [2356, 30]
+AO M-ILSM 67/162  [24, '(-20,20)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.54168095, preprocessing = 13.25s, total = 47.28s; MIPSOL cuts = [292, 6, 1], root cuts = [2207, 8]
+AO M-ILSM 68/162  [24, '(-20,20)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.99270870, preprocessing = 12.02s, total = 34.25s; MIPSOL cuts = [300, 6, 2], root cuts = [2650, 40]
+AO M-ILSM 69/162  [24, '(-20,20)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.07916448, preprocessing = 10.54s, total = 35.77s; MIPSOL cuts = [745, 12, 22], root cuts = [2475, 24]
+AO M-ILSM 70/162  [24, '(-20,20)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.96481925, preprocessing = 13.53s, total = 35.78s; MIPSOL cuts = [150, 3, 1], root cuts = [2019, 8]
+AO M-ILSM 71/162  [24, '(-20,20)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.48328275, preprocessing = 11.38s, total = 37.72s; MIPSOL cuts = [613, 12, 9], root cuts = [2259, 31]
+AO M-ILSM 72/162  [24, '(-20,20)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.58777427, preprocessing = 10.46s, total = 36.80s; MIPSOL cuts = [389, 10, 8], root cuts = [2490, 40]
+AO M-ILSM 73/162  [24, '(-20,20)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.99047076, preprocessing = 15.98s, total = 36.91s; MIPSOL cuts = [200, 4, 1], root cuts = [2248, 3]
+AO M-ILSM 74/162  [24, '(-20,20)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.57940641, preprocessing = 13.80s, total = 37.53s; MIPSOL cuts = [216, 5, 2], root cuts = [2302, 20]
+AO M-ILSM 75/162  [24, '(-20,20)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.39928930, preprocessing = 12.05s, total = 31.84s; MIPSOL cuts = [150, 3, 0], root cuts = [2392, 17]
+AO M-ILSM 76/162  [24, '(-20,20)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.95985798, preprocessing = 14.11s, total = 47.82s; MIPSOL cuts = [370, 8, 1], root cuts = [2080, 24]
+AO M-ILSM 77/162  [24, '(-20,20)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.32523046, preprocessing = 13.45s, total = 39.20s; MIPSOL cuts = [100, 2, 1], root cuts = [2418, 47]
+AO M-ILSM 78/162  [24, '(-20,20)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.07854333, preprocessing = 11.41s, total = 30.77s; MIPSOL cuts = [279, 6, 5], root cuts = [2253, 60]
+AO M-ILSM 79/162  [24, '(-20,20)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.09658429, preprocessing = 14.11s, total = 41.12s; MIPSOL cuts = [295, 6, 3], root cuts = [2330, 20]
+AO M-ILSM 80/162  [24, '(-20,20)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.15934061, preprocessing = 12.02s, total = 40.68s; MIPSOL cuts = [228, 5, 0], root cuts = [2456, 44]
+AO M-ILSM 81/162  [24, '(-20,20)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.19314008, preprocessing = 11.09s, total = 35.07s; MIPSOL cuts = [348, 9, 9], root cuts = [2459, 30]
+AO M-ILSM 82/162  [30, '(-10,10)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 27.21209117, preprocessing = 12.00s, total = 38.22s; MIPSOL cuts = [600, 12, 9], root cuts = [1759, 59]
+AO M-ILSM 83/162  [30, '(-10,10)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.45250815, preprocessing = 11.18s, total = 43.85s; MIPSOL cuts = [150, 3, 1], root cuts = [2091, 72]
+AO M-ILSM 84/162  [30, '(-10,10)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.45303626, preprocessing = 10.39s, total = 74.46s; MIPSOL cuts = [2319, 23, 326], root cuts = [2899, 144]
+AO M-ILSM 85/162  [30, '(-10,10)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 29.74609394, preprocessing = 12.89s, total = 43.64s; MIPSOL cuts = [300, 6, 2], root cuts = [1851, 40]
+AO M-ILSM 86/162  [30, '(-10,10)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.38691361, preprocessing = 11.64s, total = 42.42s; MIPSOL cuts = [196, 4, 3], root cuts = [2477, 112]
+AO M-ILSM 87/162  [30, '(-10,10)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.47278423, preprocessing = 11.45s, total = 60.61s; MIPSOL cuts = [1207, 17, 148], root cuts = [2369, 83]
+AO M-ILSM 88/162  [30, '(-10,10)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.52688467, preprocessing = 13.28s, total = 39.38s; MIPSOL cuts = [150, 3, 2], root cuts = [1829, 52]
+AO M-ILSM 89/162  [30, '(-10,10)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.18145579, preprocessing = 12.45s, total = 52.43s; MIPSOL cuts = [250, 5, 3], root cuts = [2308, 76]
+AO M-ILSM 90/162  [30, '(-10,10)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.25239966, preprocessing = 12.47s, total = 83.43s; MIPSOL cuts = [1409, 11, 241], root cuts = [2468, 105]
+AO M-ILSM 91/162  [30, '(-10,10)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.33156784, preprocessing = 15.25s, total = 50.91s; MIPSOL cuts = [400, 8, 5], root cuts = [1880, 38]
+AO M-ILSM 92/162  [30, '(-10,10)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.07125528, preprocessing = 13.87s, total = 46.82s; MIPSOL cuts = [259, 6, 5], root cuts = [2149, 93]
+AO M-ILSM 93/162  [30, '(-10,10)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.36571038, preprocessing = 12.85s, total = 84.20s; MIPSOL cuts = [1442, 14, 353], root cuts = [2465, 122]
+AO M-ILSM 94/162  [30, '(-10,10)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.80154705, preprocessing = 14.49s, total = 43.40s; MIPSOL cuts = [533, 11, 6], root cuts = [1749, 52]
+AO M-ILSM 95/162  [30, '(-10,10)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.54215390, preprocessing = 12.79s, total = 62.12s; MIPSOL cuts = [134, 3, 3], root cuts = [2161, 79]
+AO M-ILSM 96/162  [30, '(-10,10)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.88408764, preprocessing = 12.75s, total = 81.61s; MIPSOL cuts = [1526, 11, 398], root cuts = [2574, 137]
+AO M-ILSM 97/162  [30, '(-10,10)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.01167888, preprocessing = 14.04s, total = 47.47s; MIPSOL cuts = [532, 11, 4], root cuts = [1811, 61]
+AO M-ILSM 98/162  [30, '(-10,10)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.68356126, preprocessing = 12.94s, total = 52.19s; MIPSOL cuts = [250, 5, 2], root cuts = [1993, 75]
+AO M-ILSM 99/162  [30, '(-10,10)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.99128606, preprocessing = 12.48s, total = 96.39s; MIPSOL cuts = [1288, 13, 323], root cuts = [2507, 127]
+AO M-ILSM 100/162  [30, '(-10,10)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.89438299, preprocessing = 16.22s, total = 54.98s; MIPSOL cuts = [353, 8, 4], root cuts = [1692, 32]
+AO M-ILSM 101/162  [30, '(-10,10)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 38.71083411, preprocessing = 15.44s, total = 64.93s; MIPSOL cuts = [546, 14, 9], root cuts = [1952, 66]
+AO M-ILSM 102/162  [30, '(-10,10)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.10867515, preprocessing = 14.99s, total = 72.65s; MIPSOL cuts = [1191, 12, 292], root cuts = [2471, 144]
+AO M-ILSM 103/162  [30, '(-10,10)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.30585202, preprocessing = 14.91s, total = 49.74s; MIPSOL cuts = [564, 12, 6], root cuts = [1895, 48]
+AO M-ILSM 104/162  [30, '(-10,10)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.95235070, preprocessing = 13.92s, total = 45.48s; MIPSOL cuts = [622, 14, 11], root cuts = [2182, 73]
+AO M-ILSM 105/162  [30, '(-10,10)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.98123316, preprocessing = 13.04s, total = 71.43s; MIPSOL cuts = [1252, 9, 284], root cuts = [2557, 170]
+AO M-ILSM 106/162  [30, '(-10,10)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.67507336, preprocessing = 14.58s, total = 46.48s; MIPSOL cuts = [300, 6, 4], root cuts = [1817, 45]
+AO M-ILSM 107/162  [30, '(-10,10)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.55817807, preprocessing = 13.14s, total = 46.02s; MIPSOL cuts = [296, 6, 4], root cuts = [2149, 66]
+AO M-ILSM 108/162  [30, '(-10,10)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.53645605, preprocessing = 12.35s, total = 77.07s; MIPSOL cuts = [1466, 13, 336], root cuts = [2962, 196]
+AO M-ILSM 109/162  [30, '(-15,15)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 26.80775224, preprocessing = 12.70s, total = 41.69s; MIPSOL cuts = [350, 7, 3], root cuts = [1945, 36]
+AO M-ILSM 110/162  [30, '(-15,15)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.39502478, preprocessing = 11.93s, total = 44.50s; MIPSOL cuts = [50, 1, 0], root cuts = [2166, 80]
+AO M-ILSM 111/162  [30, '(-15,15)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.89308309, preprocessing = 11.23s, total = 54.87s; MIPSOL cuts = [1663, 23, 118], root cuts = [2860, 92]
+AO M-ILSM 112/162  [30, '(-15,15)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.07912631, preprocessing = 12.99s, total = 40.79s; MIPSOL cuts = [417, 8, 5], root cuts = [2134, 48]
+AO M-ILSM 113/162  [30, '(-15,15)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.19838071, preprocessing = 12.04s, total = 46.99s; MIPSOL cuts = [429, 10, 9], root cuts = [2237, 101]
+AO M-ILSM 114/162  [30, '(-15,15)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.70667311, preprocessing = 11.49s, total = 80.64s; MIPSOL cuts = [2169, 20, 414], root cuts = [2274, 102]
+AO M-ILSM 115/162  [30, '(-15,15)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 31.86239344, preprocessing = 13.27s, total = 45.39s; MIPSOL cuts = [150, 3, 1], root cuts = [2236, 53]
+AO M-ILSM 116/162  [30, '(-15,15)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.07471531, preprocessing = 12.84s, total = 50.00s; MIPSOL cuts = [659, 15, 9], root cuts = [2543, 100]
+AO M-ILSM 117/162  [30, '(-15,15)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 42.16651523, preprocessing = 12.36s, total = 93.61s; MIPSOL cuts = [1832, 13, 522], root cuts = [2447, 130]
+AO M-ILSM 118/162  [30, '(-15,15)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.59372471, preprocessing = 15.02s, total = 56.77s; MIPSOL cuts = [250, 5, 2], root cuts = [1788, 27]
+AO M-ILSM 119/162  [30, '(-15,15)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.51404824, preprocessing = 14.71s, total = 48.84s; MIPSOL cuts = [559, 14, 6], root cuts = [2241, 65]
+AO M-ILSM 120/162  [30, '(-15,15)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.28561400, preprocessing = 13.28s, total = 64.80s; MIPSOL cuts = [1497, 16, 228], root cuts = [2426, 79]
+AO M-ILSM 121/162  [30, '(-15,15)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 32.45310923, preprocessing = 13.54s, total = 41.24s; MIPSOL cuts = [774, 14, 14], root cuts = [1796, 59]
+AO M-ILSM 122/162  [30, '(-15,15)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.85009595, preprocessing = 13.11s, total = 48.43s; MIPSOL cuts = [537, 12, 7], root cuts = [2194, 63]
+AO M-ILSM 123/162  [30, '(-15,15)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 42.99101078, preprocessing = 12.05s, total = 85.39s; MIPSOL cuts = [1755, 13, 512], root cuts = [2584, 150]
+AO M-ILSM 124/162  [30, '(-15,15)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.12935985, preprocessing = 13.93s, total = 50.35s; MIPSOL cuts = [648, 16, 12], root cuts = [2148, 45]
+AO M-ILSM 125/162  [30, '(-15,15)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 38.52375738, preprocessing = 13.03s, total = 50.97s; MIPSOL cuts = [539, 14, 9], root cuts = [2238, 66]
+AO M-ILSM 126/162  [30, '(-15,15)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.52861346, preprocessing = 12.14s, total = 96.62s; MIPSOL cuts = [1734, 11, 598], root cuts = [2535, 137]
+AO M-ILSM 127/162  [30, '(-15,15)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.53799994, preprocessing = 16.24s, total = 73.90s; MIPSOL cuts = [479, 10, 10], root cuts = [1771, 58]
+AO M-ILSM 128/162  [30, '(-15,15)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.63410292, preprocessing = 16.20s, total = 52.44s; MIPSOL cuts = [486, 16, 14], root cuts = [2291, 56]
+AO M-ILSM 129/162  [30, '(-15,15)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 45.26120567, preprocessing = 15.08s, total = 79.62s; MIPSOL cuts = [1159, 12, 299], root cuts = [2539, 160]
+AO M-ILSM 130/162  [30, '(-15,15)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.89263265, preprocessing = 14.71s, total = 42.74s; MIPSOL cuts = [300, 6, 3], root cuts = [2076, 57]
+AO M-ILSM 131/162  [30, '(-15,15)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 40.58325676, preprocessing = 14.11s, total = 49.21s; MIPSOL cuts = [402, 10, 5], root cuts = [2584, 132]
+AO M-ILSM 132/162  [30, '(-15,15)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 45.24609644, preprocessing = 13.17s, total = 90.63s; MIPSOL cuts = [1512, 13, 540], root cuts = [2641, 186]
+AO M-ILSM 133/162  [30, '(-15,15)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.48543038, preprocessing = 14.00s, total = 46.74s; MIPSOL cuts = [298, 5, 5], root cuts = [1865, 62]
+AO M-ILSM 134/162  [30, '(-15,15)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.94353576, preprocessing = 12.86s, total = 67.75s; MIPSOL cuts = [571, 14, 13], root cuts = [2237, 94]
+AO M-ILSM 135/162  [30, '(-15,15)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 44.73993147, preprocessing = 12.89s, total = 88.21s; MIPSOL cuts = [1660, 18, 520], root cuts = [2989, 220]
+AO M-ILSM 136/162  [30, '(-20,20)', -5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 26.91220676, preprocessing = 12.85s, total = 51.36s; MIPSOL cuts = [750, 14, 10], root cuts = [1942, 62]
+AO M-ILSM 137/162  [30, '(-20,20)', -5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.33887611, preprocessing = 12.09s, total = 56.05s; MIPSOL cuts = [367, 8, 7], root cuts = [2147, 100]
+AO M-ILSM 138/162  [30, '(-20,20)', -5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.51640184, preprocessing = 12.31s, total = 66.78s; MIPSOL cuts = [2075, 17, 162], root cuts = [2841, 135]
+AO M-ILSM 139/162  [30, '(-20,20)', -5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.49283962, preprocessing = 13.66s, total = 45.82s; MIPSOL cuts = [646, 11, 10], root cuts = [1728, 42]
+AO M-ILSM 140/162  [30, '(-20,20)', -5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.12923393, preprocessing = 12.95s, total = 46.87s; MIPSOL cuts = [776, 19, 15], root cuts = [2254, 93]
+AO M-ILSM 141/162  [30, '(-20,20)', -5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 42.48066431, preprocessing = 12.29s, total = 78.49s; MIPSOL cuts = [2067, 17, 349], root cuts = [2875, 157]
+AO M-ILSM 142/162  [30, '(-20,20)', -5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 33.40454912, preprocessing = 14.08s, total = 44.26s; MIPSOL cuts = [300, 6, 3], root cuts = [1880, 59]
+AO M-ILSM 143/162  [30, '(-20,20)', -5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.06113679, preprocessing = 12.78s, total = 50.35s; MIPSOL cuts = [557, 12, 8], root cuts = [2244, 95]
+AO M-ILSM 144/162  [30, '(-20,20)', -5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 44.72299024, preprocessing = 11.85s, total = 108.10s; MIPSOL cuts = [2420, 13, 692], root cuts = [2929, 236]
+AO M-ILSM 145/162  [30, '(-20,20)', 0, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 30.77964761, preprocessing = 15.60s, total = 47.22s; MIPSOL cuts = [300, 6, 2], root cuts = [1748, 24]
+AO M-ILSM 146/162  [30, '(-20,20)', 0, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.05101455, preprocessing = 14.57s, total = 51.50s; MIPSOL cuts = [664, 14, 7], root cuts = [2438, 98]
+AO M-ILSM 147/162  [30, '(-20,20)', 0, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 42.44515773, preprocessing = 13.38s, total = 70.83s; MIPSOL cuts = [1555, 20, 161], root cuts = [2879, 158]
+AO M-ILSM 148/162  [30, '(-20,20)', 0, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 34.00489280, preprocessing = 14.90s, total = 42.98s; MIPSOL cuts = [791, 10, 15], root cuts = [1850, 48]
+AO M-ILSM 149/162  [30, '(-20,20)', 0, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 39.67796965, preprocessing = 13.83s, total = 52.22s; MIPSOL cuts = [566, 15, 10], root cuts = [2542, 110]
+AO M-ILSM 150/162  [30, '(-20,20)', 0, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 45.34438836, preprocessing = 12.49s, total = 97.18s; MIPSOL cuts = [2089, 14, 654], root cuts = [2612, 180]
+AO M-ILSM 151/162  [30, '(-20,20)', 0, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 35.93186898, preprocessing = 13.73s, total = 58.10s; MIPSOL cuts = [554, 13, 11], root cuts = [1938, 44]
+AO M-ILSM 152/162  [30, '(-20,20)', 0, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.28270162, preprocessing = 13.33s, total = 54.94s; MIPSOL cuts = [349, 8, 5], root cuts = [2487, 113]
+AO M-ILSM 153/162  [30, '(-20,20)', 0, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 46.33146484, preprocessing = 12.18s, total = 74.94s; MIPSOL cuts = [1661, 13, 300], root cuts = [2555, 131]
+AO M-ILSM 154/162  [30, '(-20,20)', 5, 5, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 36.17097620, preprocessing = 17.12s, total = 45.44s; MIPSOL cuts = [255, 5, 3], root cuts = [1923, 66]
+AO M-ILSM 155/162  [30, '(-20,20)', 5, 5, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 41.42887435, preprocessing = 15.97s, total = 54.22s; MIPSOL cuts = [625, 11, 23], root cuts = [2202, 84]
+AO M-ILSM 156/162  [30, '(-20,20)', 5, 5, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 46.24798170, preprocessing = 14.19s, total = 70.85s; MIPSOL cuts = [1216, 11, 213], root cuts = [2559, 173]
+AO M-ILSM 157/162  [30, '(-20,20)', 5, 10, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.73704073, preprocessing = 14.76s, total = 45.42s; MIPSOL cuts = [518, 10, 14], root cuts = [1865, 61]
+AO M-ILSM 158/162  [30, '(-20,20)', 5, 10, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.47667843, preprocessing = 13.71s, total = 48.75s; MIPSOL cuts = [649, 25, 30], root cuts = [2219, 119]
+AO M-ILSM 159/162  [30, '(-20,20)', 5, 10, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 48.05919064, preprocessing = 12.70s, total = 98.42s; MIPSOL cuts = [1715, 15, 522], root cuts = [2505, 151]
+AO M-ILSM 160/162  [30, '(-20,20)', 5, 15, 0.05]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 37.94982087, preprocessing = 15.25s, total = 44.53s; MIPSOL cuts = [571, 12, 11], root cuts = [1986, 46]
+AO M-ILSM 161/162  [30, '(-20,20)', 5, 15, 0.15]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 43.73830578, preprocessing = 13.59s, total = 61.02s; MIPSOL cuts = [619, 22, 26], root cuts = [2653, 160]
+AO M-ILSM 162/162  [30, '(-20,20)', 5, 15, 0.25]
+  Scenario ranking: 100/750
+  Scenario ranking: 200/750
+  Scenario ranking: 300/750
+  Scenario ranking: 400/750
+  Scenario ranking: 500/750
+  Scenario ranking: 600/750
+  Scenario ranking: 700/750
+  Scenario ranking: 750/750
+  AO optimal cost = 48.18641600, preprocessing = 13.20s, total = 86.12s; MIPSOL cuts = [1576, 11, 455], root cuts = [2584, 176]
+Compared 162 cases under LAR.
+Updated summary for 162 cases.
+Saved results to D:\ZhangMin\OAS_WTL_20261212\experiments\B2.Robustness_LARbasedSchedule2\results
+
+进程已结束,退出代码0

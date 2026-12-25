@@ -35,7 +35,7 @@ BITS = len(decode)
 D_hat = decode / trans
 T = 240/unit  # 周期长度
 
-def boundary_margins(raw, Wbar):
+def boundary_margins(raw, Wbar, case_start):
     """Choose valid per-patient strict-threshold margins on the discrete grid.
     Enumerate reachable waiting states via integer arithmetic, allowing every
     interval in 1..7 independently (a superset of x1<=xk). Avoid excluding
@@ -56,6 +56,7 @@ def boundary_margins(raw, Wbar):
     S,N = U.shape
     eta = np.full((S,N), ETA)
     for i in range(S):
+        remaining_time(case_start, TimeLimit)
         states = np.array([max(-U[i,0],0)],dtype=np.int64)
         for k in range(N):
             H = w + max(-U[i,k],0)
@@ -83,7 +84,7 @@ MIP = None
 try:
     W_bar = W_minutes / unit
     theta = theta_original / unit
-    eta = boundary_margins(raw, W_bar)
+    eta = boundary_margins(raw, W_bar, case_start)
     print("W_bar:", W_bar, "theta:", theta, "S:", S, "N:", N)
     # Read shared .npy samples directly; u and ksi already use unit = 24.
     u = raw["u"]
@@ -94,6 +95,7 @@ try:
     wait_max_V = [[0 for k in range(N)] for i in range(S)]
     wait_max_I = [[0 for k in range(N)] for i in range(S)]
     for i in range(S):
+        remaining_time(case_start, TimeLimit)
         for k in range(N):
             # wait_max_V[i][k] = k*(max(ksi[i][k] for k in range(N))+max(max(u[i][k],0) for k in range(N)))+(k+1)*max(max(-u[i][k],0) for k in range(N))
             wait_max_V[i][k] = sum(ksi[i][j] + max(u[i][j], 0) for j in range(k)) + sum(
@@ -128,6 +130,7 @@ try:
     # x = sum(D_hat[p]*x[k,p] for p in range(2*unit))
     obj = 0
     for i in range(S):
+        remaining_time(case_start, TimeLimit)
         for k in range(N):
             obj += b_show[i][k] * (alpha * W[i, k] + theta * t[i, k]) + beta * I[i, k]
         obj += gamma * O[i]
@@ -148,6 +151,7 @@ try:
     MIP.addConstrs(t[i, 0] == 0 for i in range(S))
 
     for i in range(S):
+        remaining_time(case_start, TimeLimit)
         for k in range(1, N):
             tmp = V[i, k - 1] + ksi[i][k - 1] * (1 - t[i, k - 1]) + u[i][k - 1] - u[i][k] - sum(D_hat[p]*x[k-1,p] for p in range(BITS))
             MIP.addConstr(V[i, k] - I[i, k] == tmp)
@@ -189,8 +193,8 @@ try:
             D_hat[p]*x[k,p] for p in range(BITS) for k in range(N - 1)) + u[i][N - 1]))
 
     set_main_params(MIP, args, case_dir)
-    set_budget(MIP, case_start, TimeLimit)
     solve_start = time.perf_counter()
+    set_budget(MIP, case_start, TimeLimit)
     MIP.optimize()
     time_end = time.perf_counter()
     preprocessing_seconds = solve_start - case_start

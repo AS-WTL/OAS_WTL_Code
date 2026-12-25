@@ -76,7 +76,7 @@ def select_strongly_violated(q_lp, z_i, K, epsilon):
 method = 'M-ILSM'
 TimeLimit = args.time_limit
 
-def boundary_margins(raw, Wbar):
+def boundary_margins(raw, Wbar, case_start):
     """Choose valid per-patient strict-threshold margins on the discrete grid.
     Enumerate reachable waiting states via integer arithmetic, allowing every
     interval in 1..7 independently (a superset of x1<=xk). Avoid excluding
@@ -97,6 +97,7 @@ def boundary_margins(raw, Wbar):
     S,N = U.shape
     eta = np.full((S,N), ETA)
     for i in range(S):
+        remaining_time(case_start, TimeLimit)
         states = np.array([max(-U[i,0],0)],dtype=np.int64)
         for k in range(N):
             H = w + max(-U[i,k],0)
@@ -123,7 +124,7 @@ def run_instance(S, N, W_minutes, theta_original):
     try:
         W_bar = W_minutes / unit
         theta = theta_original / unit
-        eta_all = boundary_margins(raw, W_bar)
+        eta_all = boundary_margins(raw, W_bar, case_start)
         eta = eta_all
         print("W_bar:", W_bar, "theta:", theta, "S:", S, "N:", N)
         print("=================Start scenario selection====================")
@@ -132,6 +133,7 @@ def run_instance(S, N, W_minutes, theta_original):
         wait_max_V = [[0 for k in range(N)] for i in range(S)]
         wait_max_I = [[0 for k in range(N)] for i in range(S)]
         for i in range(S):
+            remaining_time(case_start, TimeLimit)
             for k in range(N):
                 wait_max_V[i][k] = sum(ksi[i][j] + max(u[i][j], 0) for j in range(k)) + sum(
                     max(-u[i][j], 0) for j in range(k + 1))
@@ -339,11 +341,13 @@ def run_instance(S, N, W_minutes, theta_original):
         wait_max_V = [[0 for k in range(N)] for i in range(S - S_)]
         wait_max_I = [[0 for k in range(N)] for i in range(S - S_)]
         for i in range(S_):
+            remaining_time(case_start, TimeLimit)
             for k in range(N):
                 wait_max_V1[i][k] = sum(ksi1[i][j] + max(u1[i][j], 0) for j in range(k)) + sum(
                     max(-u1[i][j], 0) for j in range(k + 1))
                 wait_max_I1[i][k] = max(u1[i][0], 0) if k == 0 else P/trans + max(-u1[i][k - 1], 0) + max(u1[i][k], 0)
         for i in range(S - S_):
+            remaining_time(case_start, TimeLimit)
             for k in range(N):
                 wait_max_V[i][k] = sum(ksi[i][j] + max(u[i][j], 0) for j in range(k)) + sum(
                     max(-u[i][j], 0) for j in range(k + 1))
@@ -453,7 +457,10 @@ def run_instance(S, N, W_minutes, theta_original):
             model.Params.OutputFlag = 0
             model.Params.MIPGap = 0.0
             model.Params.MIPGapAbs = 0.0
+            set_budget(model, case_start, TimeLimit)
             model.optimize()
+            if model.Status == GRB.TIME_LIMIT:
+                raise BudgetExceeded("Integer subproblem reached the total time budget")
             if model.Status != GRB.OPTIMAL:
                 raise RuntimeError(f"Integer subproblem did not solve to optimality: {model.Status}")
             return model.ObjVal
@@ -521,7 +528,10 @@ def run_instance(S, N, W_minutes, theta_original):
         def SLP_solver(i, SLP):
             m = SLP
             m.Params.OutputFlag = 0
+            set_budget(m, case_start, TimeLimit)
             m.optimize()
+            if m.Status == GRB.TIME_LIMIT:
+                raise BudgetExceeded("LP subproblem reached the total time budget")
             if m.Status != GRB.OPTIMAL:
                 raise RuntimeError("LP subproblem did not solve to optimality")
             SLP_opt_obj[i] = m.objVal
@@ -596,8 +606,9 @@ def run_instance(S, N, W_minutes, theta_original):
             mip.Params.OutputFlag = 0
             mip.Params.MIPGap = 0.0
             mip.Params.MIPGapAbs = 0.0
-            mip.Params.TimeLimit = max(0.01, min(ROOT_LAG_SECONDS, seconds))
             try:
+                mip.Params.TimeLimit = min(ROOT_LAG_SECONDS, seconds,
+                                           remaining_time(case_start, TimeLimit))
                 mip.optimize()
                 # For minimization, ObjBound is a valid lower bound on the
                 # Lagrangian minimum; ObjVal alone need not be one.
@@ -613,6 +624,7 @@ def run_instance(S, N, W_minutes, theta_original):
             # Both MIPSOL and MIPNODE can be the first callback.
             # Initialise each LP once, independently of _solNum.
             for i in range(S - S_):
+                remaining_time(case_start, TimeLimit)
                 if not model._lp_initialized:
                     SP_init(x, i, SLP[i])
                 else:
@@ -635,6 +647,7 @@ def run_instance(S, N, W_minutes, theta_original):
             candidates = [a for a in candidates if feasible(a)]
             warm_cache = {}
             def cost(a):
+                remaining_time(case_start, TimeLimit)
                 key = tuple(a)
                 if key not in warm_cache:
                     warm_cache[key] = evaluate_schedule(a)
@@ -717,6 +730,7 @@ def run_instance(S, N, W_minutes, theta_original):
 
                 # integer optimality cut Q value
                 for i in range(S - S_):
+                    remaining_time(case_start, TimeLimit)
                     if E3:
                         SP_obj_deduce[i] = SP_deduce(curr_x, i)
                     else:
@@ -843,6 +857,7 @@ def run_instance(S, N, W_minutes, theta_original):
 
         obj = 0
         for i in range(S_):
+            remaining_time(case_start, TimeLimit)
             for k in range(N):
                 obj += b_show1[i][k] * (alpha * W[i, k] + theta * t[i, k]) + beta * I[i, k]
             obj += gamma * O[i]
@@ -856,6 +871,7 @@ def run_instance(S, N, W_minutes, theta_original):
         MP.addConstrs(t[i, 0] == 0 for i in range(S_))  # 第一个患者不会转诊
 
         for i in range(S_):
+            remaining_time(case_start, TimeLimit)
             for k in range(1, N):
                 tmp = V[i, k - 1] + ksi1[i][k - 1] * (1 - t[i, k - 1]) + u1[i][k - 1] - u1[i][k] - sum(
                     D_hat[p] * y[k - 1, p] for p in range(BITS))
@@ -960,15 +976,22 @@ def run_instance(S, N, W_minutes, theta_original):
         set_main_params(MP, args, case_dir)
         MP.Params.PreCrush = 1
         callback_errors = []
+        interrupted_mipsol_bounds = []
         def checked_callback(model, where):
             try:
+                remaining_time(case_start, TimeLimit)
                 my_callback(model, where)
+            except BudgetExceeded:
+                if where == GRB.Callback.MIPSOL:
+                    interrupted_mipsol_bounds.append(
+                        model.cbGet(GRB.Callback.MIPSOL_OBJBND))
+                model.terminate()
             except Exception as exc:
                 callback_errors.append(exc)
                 model.terminate()
 
-        set_budget(MP, case_start, TimeLimit)
         solve_start = time.perf_counter()
+        set_budget(MP, case_start, TimeLimit)
         MP.optimize(checked_callback)
         if callback_errors:
             raise RuntimeError("Optimization callback failed") from callback_errors[0]
@@ -978,7 +1001,9 @@ def run_instance(S, N, W_minutes, theta_original):
         print("运行时间：" + str(preprocessing_seconds + solve_seconds) + "秒")
         print("MIPSOL cuts:", cut_counts, "Root cuts:", root_cut_counts, "Root seconds:", root_seconds[0], flush=True)
         save_result(MP, y, D_hat, N, unit, case_dir, row,
-                    preprocessing_seconds, solve_seconds, raw)
+                    preprocessing_seconds, solve_seconds, raw,
+                    timed_out=bool(interrupted_mipsol_bounds),
+                    safe_bound=interrupted_mipsol_bounds[0] if interrupted_mipsol_bounds else None)
     except Exception as exc:
         save_failure(case_dir, row, case_start, exc)
         if not isinstance(exc, BudgetExceeded):

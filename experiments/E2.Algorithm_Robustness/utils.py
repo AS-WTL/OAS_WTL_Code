@@ -179,7 +179,7 @@ def recursive_costs(raw, intervals, row, unit):
 
 
 def save_result(model, decision, D_hat, N, unit, case_dir, row,
-                preprocessing_seconds, solve_seconds, raw, timed_out=False):
+                preprocessing_seconds, solve_seconds, raw, timed_out=False, safe_bound=None):
     count = int(model.SolCount)
     gap = model_attr(model, 'MIPGap') if count else None
     if count:
@@ -191,6 +191,11 @@ def save_result(model, decision, D_hat, N, unit, case_dir, row,
                 or np.any(intervals < D/unit - 1e-9)
                 or np.any(intervals > 7*D/unit + 1e-9)
                 or np.any(intervals[0] > intervals + 1e-9)):
+            if timed_out:
+                row.update(total_seconds=preprocessing_seconds+solve_seconds,
+                           mip_gap_percent=None)
+                write_row(case_dir, row)
+                return
             raise RuntimeError('Invalid binary3 incumbent')
         audit = float(np.mean(recursive_costs(raw, intervals, row, unit)))
         obj = model_attr(model, 'ObjVal')
@@ -198,6 +203,16 @@ def save_result(model, decision, D_hat, N, unit, case_dir, row,
             # Do not report a gap against an unverified incumbent objective.
             print('WARNING: incumbent objective failed recursive audit; gap left blank.', flush=True)
             gap = None
+        elif timed_out:
+            # An interrupted MIPSOL may affect the final solver gap.
+            # Use the bound saved before interruption and the audited incumbent.
+            gap = None
+            if (safe_bound is not None and math.isfinite(float(safe_bound))
+                    and abs(safe_bound) < 1e100 and safe_bound <= obj + 1e-8):
+                if abs(obj) > 0:
+                    gap = max(0.0, (obj - safe_bound) / abs(obj))
+                elif abs(safe_bound) <= 1e-8:
+                    gap = 0.0
     row.update(total_seconds=preprocessing_seconds+solve_seconds,
                mip_gap_percent=None if gap is None else 100*gap)
     write_row(case_dir, row)
